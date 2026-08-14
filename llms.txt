@@ -1,0 +1,83 @@
+# Mithilesh Gollapelli
+
+> AI / Machine Learning Engineer and Computer Science PhD researcher at the
+> University of Missouri-Columbia. Builds ML systems for scientific inverse
+> problems: Fourier Neural Operators, generative posterior inference,
+> calibrated uncertainty, and causal representation learning.
+
+Location: Columbia, Missouri, USA
+Contact: mithilesh.gollapelli7@gmail.com
+LinkedIn: https://www.linkedin.com/in/mithilesh-gollapelli-1a177613b/
+GitHub: https://github.com/mithilesh-7
+
+## Current status
+
+Open to Summer 2027 research internships, full-time AI/ML engineering and
+research scientist roles, and research collaborations. Available remote or
+willing to relocate.
+
+## Research
+
+Amortized Bayesian inversion of multi-contrast neutron reflectometry. A
+Fourier Neural Operator encoder is paired with a prior-amortized conditional
+neural spline flow to recover 16 parameters of a five-layer cell-membrane
+model from three solvent contrasts; a differentiable Abeles forward model is
+used for consistency checking. Reported R2 of 0.952 overall across 3M
+synthetic training samples. Work also covers automated data-quality gating,
+physics-derived audits (Fisher information, van Trees floors, prior-width
+response, do-attribution), causal representation learning on interventionally
+generated data, and closed-loop autonomous experimentation.
+
+## Publications and recognition
+
+- "Amortized Bayesian Inversion of Multi-Contrast Neutron Reflectometry" —
+  submitted to IEEE DSAA 2026, first author.
+- "What Can This Experiment Actually Determine?" — submitted to the AI4S'26
+  workshop at SC26, first author. A defect-injection study of physics-derived
+  audits for learned scientific inference.
+- Poster accepted, Conference on Foundation Models & AI Agents for Science
+  (SciFM 2026).
+- Poster accepted, 18th International Conference on Surface X-ray & Neutron
+  Scattering (SXNS18), Argonne National Laboratory.
+- Peer reviewer, IEEE DSAA 2026.
+
+## Selected projects
+
+- SILO+ — latent-diffusion image restoration on FFHQ. Multi-scale convolution
+  and spatial-attention operator with frozen Stable Diffusion VAE/UNet.
+  ~48% LPIPS gain on inpainting, ~47% on Gaussian deblurring.
+- Protein disorder prediction — residue-level classifier fusing ESM-2
+  embeddings with engineered features via CNN, Transformer, BiLSTM and a gated
+  fusion head. ROC-AUC 0.836, F1 0.575, MCC 0.469.
+- Amazon review sentiment and rating classification — RoBERTa and DistilBERT,
+  ~84% on 3-class sentiment, ~80% on 5-class rating.
+- Multidrug antibiotic resistance prediction — multi-label clinical task,
+  LightGBM ~0.90 F1 and ~0.96 ROC-AUC.
+- Redlining's Legacy in Greater St. Louis — master's thesis joining HOLC maps
+  with census, EPA and crime data.
+- Real-time churn and sentiment pipelines on AWS SageMaker.
+
+## Experience
+
+- Graduate Machine Learning Researcher, University of Missouri-Columbia
+  (Aug 2025 - present).
+- Data Analyst, Maven Enterprise Solutions (Jun 2023 - Jul 2025). Cut
+  reporting errors 20%, issue-resolution time 40%, manual tagging effort 60%.
+- Business Analyst, Coupontopay (Jan 2020 - Jul 2021). A/B experiments and
+  clustering; +45% click-through rate.
+
+## Education
+
+- PhD, Computer Science, University of Missouri-Columbia (Aug 2025 - present), GPA 3.95/4.00
+- MS, Data Science & Analytics, University of Missouri-Columbia (2021-2023), GPA 3.81/4.00
+- BTech, Electronics & Communication Engineering, Manipal University (2016-2020)
+
+## Skills
+
+Python, SQL, R, C++, Bash. PyTorch, TensorFlow, Keras, scikit-learn, XGBoost,
+LightGBM. Transformers, CNNs, BiLSTM, attention, VAEs, diffusion models,
+normalizing flows, flow matching, Fourier Neural Operators. Hugging Face,
+LLM fine-tuning, RoBERTa, DistilBERT, ESM-2, RAG. Structural causal models,
+do-calculus, counterfactuals, identifiability, invariance auditing.
+AWS SageMaker/EC2/S3/RDS/Lambda, GCP, Docker, Git, Linux. Pandas, NumPy,
+SciPy, ETL, PCA, SMOTE, K-Means, DBSCAN, Tableau.

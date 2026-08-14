@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mithilesh Gollapelli — AI / ML Engineer & PhD Researcher</title>
+<meta name="description" content="Mithilesh Gollapelli builds machine learning systems for problems where the data doesn't pin down a single answer — neural operators, generative posterior inference, causal representation learning, and physics-based validation for scientific instruments." />
+<meta name="author" content="Mithilesh Gollapelli" />
+<meta property="og:title" content="Mithilesh Gollapelli — AI / ML Engineer & PhD Researcher" />
+<meta property="og:description" content="Scientific machine learning: neural operators, generative posterior inference, calibrated uncertainty, and causal representation learning." />
+<meta property="og:type" content="profile" />
+<meta property="og:url" content="https://mithilesh-7.github.io/" />
+<meta property="og:image" content="https://mithilesh-7.github.io/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mithilesh Gollapelli — AI / ML Engineer & PhD Researcher" />
+<meta name="twitter:description" content="Neural operators, generative posterior inference, and causal representation learning for scientific inverse problems." />
+<meta name="twitter:image" content="https://mithilesh-7.github.io/og-image.png" />
+<meta name="theme-color" content="#0A0616" />
+<link rel="canonical" href="https://mithilesh-7.github.io/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F72585'/%3E%3Cstop offset='0.55' stop-color='%23FF7B00'/%3E%3Cstop offset='1' stop-color='%23FFD60A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='27' font-weight='700' text-anchor='middle' fill='%231A0526'%3EMG%3C/text%3E%3C/svg%3E" />
+
+<!-- Structured data: lets AI screening tools and search engines resolve
+     this page to a specific person rather than inferring from prose. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://mithilesh-7.github.io/#person",
+      "name": "Mithilesh Gollapelli",
+      "givenName": "Mithilesh",
+      "familyName": "Gollapelli",
+      "jobTitle": "AI / Machine Learning Engineer and PhD Researcher",
+      "description": "AI/ML engineer and Computer Science PhD researcher building machine learning systems for scientific inverse problems, combining Fourier Neural Operators, generative posterior inference, calibrated uncertainty, and causal representation learning.",
+      "url": "https://mithilesh-7.github.io/",
+      "email": "mailto:mithilesh.gollapelli7@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Columbia",
+        "addressRegion": "MO",
+        "addressCountry": "US"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Missouri–Columbia"
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "University of Missouri–Columbia" },
+        { "@type": "CollegeOrUniversity", "name": "Manipal University" }
+      ],
+      "knowsAbout": [
+        "Machine Learning","Deep Learning","PyTorch","TensorFlow",
+        "Fourier Neural Operators","Normalizing Flows","Flow Matching",
+        "Diffusion Models","Bayesian Inference","Uncertainty Quantification",
+        "Causal Representation Learning","Structural Causal Models",
+        "Natural Language Processing","Large Language Models","Transformers",
+        "Computer Vision","Scientific Machine Learning","Inverse Problems",
+        "Neutron Reflectometry","Autonomous Experimentation",
+        "AWS SageMaker","MLOps","Python","SQL"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/mithilesh-gollapelli-1a177613b/",
+        "https://github.com/mithilesh-7"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://mithilesh-7.github.io/#page",
+      "url": "https://mithilesh-7.github.io/",
+      "name": "Mithilesh Gollapelli — AI / ML Engineer & PhD Researcher",
+      "mainEntity": { "@id": "https://mithilesh-7.github.io/#person" },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PALETTE — derived from the `plasma` colormap, the ramp used
+   to render scattering intensity maps. Deep violet to yellow.
+   ============================================================ */
+:root{
+  --void:#0A0616;
+  --void-2:#120A24;
+  --panel:rgba(28,14,52,.58);
+  --panel-solid:#170D2B;
+  --edge:rgba(186,140,255,.16);
+  --edge-hot:rgba(247,37,133,.34);
+
+  --p1:#6A1FB0;   /* violet   */
+  --p2:#B5179E;   /* purple-magenta */
+  --p3:#F72585;   /* magenta  */
+  --p4:#FF7B00;   /* orange   */
+  --p5:#FFD60A;   /* yellow   */
+
+  --paper:#F7EFFF;
+  --muted:#A88FC9;
+  --muted-2:#7E68A0;
+
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Public Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+
+  --maxw:1180px;
+  --r:18px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--void);
+  color:var(--paper);
+  font-family:var(--body);
+  font-size:16.5px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+/* ambient plasma bloom */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(760px 520px at 78% -6%, rgba(247,37,133,.20), transparent 70%),
+    radial-gradient(700px 620px at 6% 12%, rgba(106,31,176,.28), transparent 72%),
+    radial-gradient(900px 700px at 50% 108%, rgba(255,123,0,.10), transparent 70%);
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+::selection{background:var(--p3);color:#fff}
+
+.wrap{width:min(var(--maxw),calc(100% - 44px));margin-inline:auto;position:relative;z-index:1}
+
+/* ---------- shared type utilities ---------- */
+.tag{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--p5);font-weight:500;
+}
+.sec-head{margin:0 0 44px}
+.sec-title{
+  font-family:var(--display);font-weight:800;letter-spacing:-.045em;
+  font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.02;margin:14px 0 0;
+}
+.sec-sub{color:var(--muted);max-width:64ch;margin:16px 0 0;font-size:1.03rem}
+
+/* fringe rule — a divider drawn from the shape of a reflectivity decay */
+.fringe{height:2px;border:0;margin:0;
+  background:linear-gradient(90deg,var(--p1),var(--p2) 22%,var(--p3) 45%,var(--p4) 70%,var(--p5));
+  opacity:.5;mask-image:repeating-linear-gradient(90deg,#000 0 26px,transparent 26px 34px);
+  -webkit-mask-image:repeating-linear-gradient(90deg,#000 0 26px,transparent 26px 34px);
+}
+
+section{padding:96px 0;position:relative;z-index:1}
+
+/* =================== NAV =================== */
+.nav{position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);
+  background:rgba(10,6,22,.78);border-bottom:1px solid var(--edge)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:800;letter-spacing:-.03em}
+.mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--p3),var(--p4) 55%,var(--p5));color:#1A0526;
+  font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:-.05em}
+.brand span{font-size:15.5px;white-space:nowrap}
+.nav-links{display:flex;gap:24px;font-family:var(--mono);font-size:12.5px;
+  letter-spacing:.05em;color:var(--muted);align-items:center}
+.nav-links a{transition:color .18s}
+.nav-links a:hover{color:var(--p5)}
+.nav-cta{border:1px solid var(--edge-hot);border-radius:999px;padding:8px 15px;color:var(--p3)!important;white-space:nowrap}
+.nav-cta:hover{background:rgba(247,37,133,.12)}
+@media(max-width:900px){.nav-links a:not(.nav-cta){display:none}}
+@media(max-width:460px){
+  .brand span{font-size:13px}
+  .mark{width:30px;height:30px;font-size:12.5px}
+  .nav-cta{padding:7px 12px;font-size:11.5px}
+  .nav-in{min-height:60px}
+}
+
+/* =================== HERO =================== */
+.hero{padding:74px 0 72px;display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:6px 13px;border-radius:999px;
+  border:1px solid var(--edge-hot);background:rgba(247,37,133,.08);
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#FFC8E4}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--p5);box-shadow:0 0 0 5px rgba(255,214,10,.15)}
+.hero h1{
+  font-family:var(--display);font-weight:800;letter-spacing:-.055em;
+  font-size:clamp(2.45rem,4.6vw,4.05rem);line-height:.96;margin:24px 0 0;
+  text-wrap:balance;
+}
+.hot{background:linear-gradient(96deg,var(--p3) 0%,var(--p4) 52%,var(--p5) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lede{color:var(--muted);font-size:1.12rem;max-width:56ch;margin:22px 0 0}
+.hero p.lede strong{color:var(--paper);font-weight:600}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 19px;border-radius:12px;
+  font-weight:700;font-size:14.5px;border:1px solid var(--edge);transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-1{background:linear-gradient(120deg,var(--p3),var(--p4));color:#1A0526;border:0;
+  box-shadow:0 10px 34px rgba(247,37,133,.3)}
+.btn-2{background:rgba(255,255,255,.04);color:var(--paper)}
+.btn-2:hover{border-color:var(--p5);color:var(--p5)}
+
+/* --- the signature: live reflectivity figure --- */
+.figure{border:1px solid var(--edge);border-radius:var(--r);background:var(--panel);
+  padding:18px 18px 14px;backdrop-filter:blur(8px);box-shadow:0 26px 70px rgba(0,0,0,.42)}
+.fig-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.fig-top .t{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.fig-top .v{font-family:var(--mono);font-size:11px;color:var(--p5)}
+#plot{display:block;width:100%;height:330px}
+.fig-cap{font-size:13.2px;color:var(--muted);margin:10px 2px 0;line-height:1.55}
+.fig-cap b{color:var(--p5);font-weight:600}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:9px;font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
+.legend i{display:inline-block;width:16px;height:2px;vertical-align:middle;margin-right:7px}
+@media(max-width:940px){.hero{grid-template-columns:1fr;gap:40px;padding-top:52px}#plot{height:270px}}
+
+/* =================== METRICS =================== */
+.metrics{border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);
+  background:rgba(255,255,255,.014)}
+.metrics .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--edge)}
+.m{background:var(--void);padding:30px 24px}
+.m .n{font-family:var(--display);font-weight:800;letter-spacing:-.05em;
+  font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1;
+  background:linear-gradient(100deg,var(--p3),var(--p5));-webkit-background-clip:text;background-clip:text;color:transparent}
+.m .l{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);margin-top:10px;line-height:1.5}
+@media(max-width:760px){.metrics .wrap{grid-template-columns:repeat(2,1fr)}}
+
+/* =================== RESEARCH PIPELINE =================== */
+.pipe{display:grid;gap:0;margin-top:8px}
+.stage{display:grid;grid-template-columns:150px 1fr;gap:34px;padding:36px 0;
+  border-top:1px solid var(--edge)}
+.stage:last-child{border-bottom:1px solid var(--edge)}
+.stage-key{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted-2);padding-top:7px;position:relative}
+.stage-key b{display:block;color:var(--p5);font-weight:600;margin-bottom:5px}
+.stage-key .bar{display:block;width:44px;height:3px;border-radius:2px;margin-top:12px}
+.stage h3{font-family:var(--display);font-weight:700;letter-spacing:-.035em;
+  font-size:clamp(1.3rem,2.5vw,1.72rem);margin:0 0 12px;line-height:1.2}
+.stage p{margin:0;color:var(--muted);max-width:78ch}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.chip{font-family:var(--mono);font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:7px;
+  border:1px solid var(--edge);color:var(--muted);background:rgba(255,255,255,.025)}
+.chip.hot{border-color:var(--edge-hot);color:#FFB9DC;background:rgba(247,37,133,.09)}
+@media(max-width:760px){.stage{grid-template-columns:1fr;gap:14px}.stage-key .bar{display:none}}
+
+/* =================== PAPERS =================== */
+.papers{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.paper{border:1px solid var(--edge);border-radius:var(--r);padding:26px;background:var(--panel);
+  backdrop-filter:blur(8px);transition:transform .2s,border-color .2s}
+.paper:hover{transform:translateY(-3px);border-color:var(--edge-hot)}
+.paper .venue{font-family:var(--mono);font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--p4)}
+.paper h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;font-size:1.24rem;margin:12px 0 10px;line-height:1.25}
+.paper p{margin:0;color:var(--muted);font-size:.96rem}
+.status{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-family:var(--mono);
+  font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
+.status .sd{width:6px;height:6px;border-radius:50%;background:var(--p4)}
+.honors{margin-top:20px;border:1px solid var(--edge);border-radius:var(--r);padding:24px 26px;
+  background:linear-gradient(120deg,rgba(106,31,176,.20),rgba(247,37,133,.08))}
+.honors ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:11px}
+.honors li{display:grid;grid-template-columns:auto 1fr;gap:13px;align-items:baseline;color:var(--muted);font-size:.97rem}
+.honors li b{color:var(--paper);font-weight:600}
+.honors li .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--p5);white-space:nowrap}
+@media(max-width:820px){.papers{grid-template-columns:1fr}}
+
+/* =================== PROJECTS =================== */
+.feature{border:1px solid var(--edge);border-radius:26px;overflow:hidden;background:var(--panel);
+  display:grid;grid-template-columns:.92fr 1.08fr;backdrop-filter:blur(8px)}
+.feature-art{background:
+  radial-gradient(420px 300px at 30% 25%,rgba(247,37,133,.28),transparent 68%),
+  radial-gradient(360px 320px at 78% 78%,rgba(255,123,0,.22),transparent 66%),
+  var(--void-2);
+  padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;
+  border-right:1px solid var(--edge)}
+.flowline{display:grid;gap:12px}
+.node{border:1px solid var(--edge);border-radius:12px;padding:13px 15px;background:rgba(10,6,22,.55);
+  font-family:var(--mono);font-size:12px;letter-spacing:.05em;color:var(--paper)}
+.node small{display:block;color:var(--muted-2);font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+.arrow{justify-self:center;color:var(--p4);font-size:15px;line-height:1}
+.feature-body{padding:36px}
+.feature-body h3{font-family:var(--display);font-weight:800;letter-spacing:-.04em;
+  font-size:clamp(1.5rem,3vw,2.05rem);margin:14px 0 14px;line-height:1.12}
+.feature-body p{color:var(--muted);margin:0 0 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px;
+  border-top:1px solid var(--edge);padding-top:20px}
+.stats div b{display:block;font-family:var(--display);font-weight:700;font-size:1.16rem;color:var(--p5);letter-spacing:-.02em}
+.stats div span{font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted-2)}
+@media(max-width:900px){.feature{grid-template-columns:1fr}.feature-art{border-right:0;border-bottom:1px solid var(--edge)}
+  .stats{grid-template-columns:repeat(2,1fr)}}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.card{border:1px solid var(--edge);border-radius:var(--r);padding:24px;background:var(--panel);
+  backdrop-filter:blur(8px);display:flex;flex-direction:column;gap:11px;
+  transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--edge-hot);box-shadow:0 18px 46px rgba(247,37,133,.14)}
+.card .dom{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--p4)}
+.card h4{font-family:var(--display);font-weight:700;letter-spacing:-.03em;font-size:1.14rem;margin:0;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.res{display:flex;gap:16px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--edge)}
+.res b{font-family:var(--mono);font-size:12px;color:var(--p5);font-weight:600}
+.res b em{font-style:normal;color:var(--muted-2);font-size:10px;letter-spacing:.08em;text-transform:uppercase;display:block}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+
+/* =================== EXPERIENCE =================== */
+.tl{position:relative;margin-top:8px;padding-left:26px}
+.tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:2px;
+  background:linear-gradient(180deg,var(--p5),var(--p3) 45%,var(--p1))}
+.job{position:relative;padding:0 0 40px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-26px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--void);border:2px solid var(--p3);box-shadow:0 0 0 4px rgba(247,37,133,.12)}
+.job .when{font-family:var(--mono);font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--p5)}
+.job h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;font-size:1.28rem;margin:9px 0 3px}
+.job .where{color:var(--muted-2);font-size:.9rem;font-family:var(--mono);letter-spacing:.03em}
+.job ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.job li{color:var(--muted);position:relative;padding-left:19px;font-size:.97rem}
+.job li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:2px;background:var(--p4)}
+
+/* =================== SKILLS =================== */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sk{border:1px solid var(--edge);border-radius:var(--r);padding:24px;background:var(--panel)}
+.sk h4{font-family:var(--display);font-weight:700;font-size:1.04rem;letter-spacing:-.02em;margin:0 0 14px;
+  display:flex;align-items:center;gap:10px}
+.sk h4 i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.sk p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.75}
+@media(max-width:980px){.skills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.skills{grid-template-columns:1fr}}
+
+/* =================== EDUCATION =================== */
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ed{border:1px solid var(--edge);border-radius:var(--r);padding:24px;background:var(--panel)}
+.ed .deg{font-family:var(--display);font-weight:700;font-size:1.08rem;letter-spacing:-.02em;margin:0 0 6px}
+.ed .sch{color:var(--muted);font-size:.94rem;margin:0}
+.ed .meta{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--p5);margin-top:14px;
+  padding-top:12px;border-top:1px solid var(--edge)}
+@media(max-width:880px){.edu{grid-template-columns:1fr}}
+
+/* =================== CONTACT =================== */
+.contact{border:1px solid var(--edge);border-radius:26px;padding:52px;text-align:center;
+  background:radial-gradient(700px 320px at 50% 0%,rgba(247,37,133,.20),transparent 70%),var(--panel-solid)}
+.contact h2{font-family:var(--display);font-weight:800;letter-spacing:-.05em;
+  font-size:clamp(2rem,4.6vw,3.2rem);margin:14px 0 0;line-height:1.02}
+.contact p{color:var(--muted);max-width:58ch;margin:18px auto 0}
+.contact .actions{justify-content:center}
+.foot{border-top:1px solid var(--edge);padding:26px 0;margin-top:80px}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted-2)}
+
+/* status row under hero CTAs — answers the 30-second test */
+.status-row{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:26px;padding-top:22px;
+  border-top:1px solid var(--edge);font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.status-row span{display:inline-flex;align-items:center;gap:8px}
+.status-row i{width:6px;height:6px;border-radius:50%;display:inline-block;background:var(--p4)}
+.status-row .live{background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.15)}
+
+/* what I'm looking for */
+.seeking{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 6px;text-align:left}
+.seeking div{border:1px solid var(--edge);border-radius:14px;padding:16px 18px;background:rgba(10,6,22,.34)}
+.seeking b{display:block;font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:-.02em;margin-bottom:5px}
+.seeking span{color:var(--muted);font-size:.88rem;line-height:1.55}
+@media(max-width:760px){.seeking{grid-template-columns:1fr}}
+
+/* portrait — falls back to the monogram if photo.jpg is absent */
+.who{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+.who .pic{width:74px;height:74px;border-radius:50%;object-fit:cover;
+  border:2px solid var(--p4);box-shadow:0 8px 26px rgba(255,123,0,.24);background:var(--void-2)}
+.who .fallback{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:-.05em;color:#1A0526;
+  background:linear-gradient(140deg,var(--p3),var(--p4) 55%,var(--p5))}
+.who .who-t{text-align:left}
+.who .who-t b{display:block;font-family:var(--display);font-weight:700;font-size:1.05rem}
+.who .who-t span{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+
+/* copy-to-clipboard */
+.copy{border:0;cursor:pointer;font-family:var(--body)}
+.copy.ok{background:linear-gradient(120deg,#3DDC84,var(--p5))}
+
+/* footer links */
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+.foot-links a:hover{color:var(--p5)}
+
+@media print{
+  body::before,.nav,.figure,.contact .actions,.foot{display:none!important}
+  body{background:#fff;color:#111}
+  section{padding:14px 0;break-inside:avoid}
+  .sec-title,.hero h1,.hot{color:#111!important;-webkit-text-fill-color:#111}
+  .card,.paper,.sk,.ed,.honors,.feature,.contact{border-color:#bbb;background:#fff}
+  .m .n{-webkit-text-fill-color:#111;color:#111}
+  p,li,.sec-sub{color:#333}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;color:#555}
+}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1!important;transform:none!important;transition:none}
+  html{scroll-behavior:auto}
+  .btn:hover,.card:hover,.paper:hover{transform:none}
+}
+:focus-visible{outline:2px solid var(--p5);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="mark">MG</span><span>Mithilesh Gollapelli</span></a>
+    <nav class="nav-links">
+      <a href="#research">Research</a>
+      <a href="#papers">Papers</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> AI / ML Engineer · PhD Researcher</span>
+      <h1>Some data has<br>more than one<br><span class="hot">right answer.</span></h1>
+      <p class="lede">I build machine learning systems for exactly those problems. My work pairs <strong>neural operators</strong> with <strong>generative posterior inference</strong>, then checks the result against the physics that produced the measurement — so the model returns a calibrated set of plausible explanations instead of one confident guess.</p>
+      <p class="lede" style="margin-top:14px">Three years of production ML engineering, now applied to scientific instruments at the University of Missouri.</p>
+      <div class="actions">
+        <a class="btn btn-1" href="#projects">See the work &rarr;</a>
+        <a class="btn btn-2" href="Mithilesh_Gollapelli_Resume.pdf" download>Download résumé</a>
+        <a class="btn btn-2" href="https://github.com/mithilesh-7" target="_blank" rel="noopener">GitHub &nearr;</a>
+      </div>
+      <div class="status-row">
+        <span><i class="live"></i>Open to 2027 internships &amp; full-time roles</span>
+        <span><i></i>Columbia, MO · remote or relocation</span>
+        <span><i></i>PhD candidate · 3+ yrs industry</span>
+      </div>
+    </div>
+
+    <!-- SIGNATURE: live reflectivity simulation -->
+    <figure class="figure" style="margin:0">
+      <div class="fig-top">
+        <span class="t">Reflectivity R(q) vs. q (Å⁻¹)</span>
+        <span class="v" id="fig-count">12 candidate structures</span>
+      </div>
+      <canvas id="plot" role="img" aria-label="Simulated neutron reflectivity curves for twelve different membrane structures, computed live using the Parratt recursion. The curves are indistinguishable at low momentum transfer and separate only at high q."></canvas>
+      <div class="legend">
+        <span><i style="background:linear-gradient(90deg,#6A1FB0,#F72585)"></i>Candidate structures</span>
+        <span><i style="background:#FF7B00"></i>Posterior median</span>
+        <span><i style="background:#FFD60A"></i>Measured R(q)</span>
+      </div>
+      <figcaption class="fig-cap">Twelve different five-layer membranes, simulated live in your browser with the Parratt recursion. They are <b>indistinguishable below q ≈ 0.08 Å⁻¹</b> and only separate where the signal has already decayed four orders of magnitude. That is the inverse problem I work on.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- ============ METRICS ============ -->
+<div class="metrics">
+  <div class="wrap">
+    <div class="m"><div class="n">3M</div><div class="l">Synthetic samples in the core inversion study</div></div>
+    <div class="m"><div class="n">0.952</div><div class="l">R² recovering 16 physical parameters</div></div>
+    <div class="m"><div class="n">40%</div><div class="l">Faster issue resolution from deployed ML</div></div>
+    <div class="m"><div class="n">3.95</div><div class="l">PhD GPA · University of Missouri</div></div>
+  </div>
+</div>
+
+<!-- ============ RESEARCH ============ -->
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag">Doctoral research</span>
+      <h2 class="sec-title">One measurement in.<br>A defensible answer out.</h2>
+      <p class="sec-sub">A neutron beam measures how much of itself reflects off a layered membrane, but the phase is lost — so many different physical structures explain nearly the same curve. My research follows that measurement through four stages, and each stage exists because the one before it can quietly fail.</p>
+    </div>
+
+    <div class="pipe">
+      <article class="stage rv">
+        <div class="stage-key"><b>Stage 01</b>Screen<span class="bar" style="background:var(--p1)"></span></div>
+        <div>
+          <h3>Decide whether the measurement is worth inverting</h3>
+          <p>Real instrument data is noisy, truncated, and sometimes corrupted. I built an automated data-quality stage that filters low-information and broken measurements before they reach the model, so the inference layer never spends its confidence on a curve that never carried the answer in the first place.</p>
+          <div class="chips"><span class="chip">Data-quality gating</span><span class="chip">Signal-to-noise screening</span><span class="chip">Instrument artifacts</span></div>
+        </div>
+      </article>
+
+      <article class="stage rv">
+        <div class="stage-key"><b>Stage 02</b>Invert<span class="bar" style="background:var(--p2)"></span></div>
+        <div>
+          <h3>Amortized Bayesian inversion with neural operators</h3>
+          <p>A Fourier Neural Operator encodes the reflectivity curve as a function rather than a fixed-length vector, and a conditional normalizing flow — neural spline flows and conditional flow matching — learns a full posterior over the 16 parameters of a five-layer membrane across three solvent contrasts. Trained once, it infers in milliseconds where classical fitting takes hours.</p>
+          <div class="chips"><span class="chip hot">Fourier Neural Operators</span><span class="chip hot">Neural spline flows</span><span class="chip hot">Flow matching</span><span class="chip">Prior amortization</span><span class="chip">Abelès forward model</span><span class="chip">PyTorch</span></div>
+        </div>
+      </article>
+
+      <article class="stage rv">
+        <div class="stage-key"><b>Stage 03</b>Audit<span class="bar" style="background:var(--p3)"></span></div>
+        <div>
+          <h3>Ask what the experiment could actually determine</h3>
+          <p>A posterior that is self-consistent can still be wrong. I derive per-parameter precision limits from the forward model's own geometry — van Trees floors, Fisher information, prior-width response, and do-attribution over masked q-bands — and test whether a learned posterior narrows for the reasons the physics says it should. Where the audits are blind, I say so: that negative result is the point of the work.</p>
+          <div class="chips"><span class="chip hot">Fisher information</span><span class="chip hot">van Trees bounds</span><span class="chip">Posterior calibration</span><span class="chip">Defect injection</span><span class="chip">Explainable AI</span></div>
+        </div>
+      </article>
+
+      <article class="stage rv">
+        <div class="stage-key"><b>Stage 04</b>Act<span class="bar" style="background:linear-gradient(90deg,var(--p4),var(--p5))"></span></div>
+        <div>
+          <h3>Causal latents and closed-loop experiments</h3>
+          <p>The end goal is an instrument that decides its own next measurement. I train representations on interventionally generated data so latent variables track physical causes rather than shortcut correlations, and validate them with do-attribution, counterfactual tests, identifiability checks, and invariance auditing — the properties a system needs before anyone lets it steer a beamline unsupervised.</p>
+          <div class="chips"><span class="chip hot">Causal representation learning</span><span class="chip">Structural causal models</span><span class="chip">Interventions &amp; do-calculus</span><span class="chip">Counterfactuals</span><span class="chip">Autonomous experimentation</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<hr class="fringe">
+
+<!-- ============ PAPERS ============ -->
+<section id="papers">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag">Publications &amp; recognition</span>
+      <h2 class="sec-title">Written up, sent out,<br>reviewed by peers.</h2>
+    </div>
+
+    <div class="papers">
+      <article class="paper rv">
+        <div class="venue">IEEE DSAA 2026 · under review</div>
+        <h3>Amortized Bayesian Inversion of Multi-Contrast Neutron Reflectometry</h3>
+        <p>Pairs an FNO encoder with a prior-amortized conditional neural spline flow to recover 16 parameters of a five-layer cell-membrane model from three solvent contrasts, with a differentiable Abelès forward model used for consistency checking. Motivated by radiopharmaceutical candidates binding target proteins on cancer cell membranes.</p>
+        <span class="status"><span class="sd"></span>Submitted · first author</span>
+      </article>
+
+      <article class="paper rv">
+        <div class="venue">AI4S'26 workshop @ SC26 · under review</div>
+        <h3>What Can This Experiment Actually Determine?</h3>
+        <p>A physics-derived audit layer for learned scientific inference. Five controlled defects are injected into working flow-matching posteriors and six audit responses are measured, producing a detection-power matrix. The headline finding is uncomfortable and useful: no single audit catches more than three of five defects, and the whole battery is blind to the failure real estimators actually exhibit.</p>
+        <span class="status"><span class="sd"></span>Submitted · first author</span>
+      </article>
+    </div>
+
+    <div class="honors rv">
+      <span class="tag">Also on the record</span>
+      <ul>
+        <li><span class="k">Poster · 2026</span><span><b>Conference on Foundation Models &amp; AI Agents for Science (SciFM 2026)</b> — accepted, autonomous experimentation for neutron reflectometry.</span></li>
+        <li><span class="k">Poster · 2026</span><span><b>18th International Conference on Surface X-ray &amp; Neutron Scattering (SXNS18)</b> — accepted, Argonne National Laboratory.</span></li>
+        <li><span class="k">Service</span><span><b>Peer reviewer, IEEE DSAA 2026</b> — reviewing submissions in data science and advanced analytics.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="fringe">
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag">Selected work</span>
+      <h2 class="sec-title">Models shipped across science,<br>vision, language, and biology.</h2>
+      <p class="sec-sub">Different domains, one habit: build the pipeline end to end, measure it honestly, and report what it does not do.</p>
+    </div>
+
+    <article class="feature rv">
+      <div class="feature-art">
+        <div class="flowline">
+          <div class="node">R(q) &nbsp;·&nbsp; 3 contrasts &nbsp;·&nbsp; 250-point q grid<small>Measurement</small></div>
+          <div class="arrow">&darr;</div>
+          <div class="node">Fourier Neural Operator encoder<small>Spectral function encoding</small></div>
+          <div class="arrow">&darr;</div>
+          <div class="node">Conditional flow &rarr; p(&theta; | R)<small>Full posterior, not a point</small></div>
+          <div class="arrow">&darr;</div>
+          <div class="node">Abelès forward check &nbsp;·&nbsp; audits<small>Does the physics agree?</small></div>
+        </div>
+        <div class="chips">
+          <span class="chip hot">FNO</span><span class="chip hot">Normalizing flows</span><span class="chip">PyTorch</span><span class="chip">Uncertainty quantification</span>
+        </div>
+      </div>
+      <div class="feature-body">
+        <div class="venue" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--p4)">Flagship · scientific machine learning</div>
+        <h3>From reflectivity curves to calibrated physical posteriors</h3>
+        <p>The detector records intensity but loses phase, so the mapping from curve to structure is one-to-many. A deterministic regressor answers by averaging the modes together and returns a membrane that fits nothing.</p>
+        <p>I encode the measured curve with a neural operator and learn a conditional generative posterior over physically plausible solutions instead, then push samples back through the Abelès simulator to check them against the noise envelope. Built to slot into a closed-loop reflectometry instrument.</p>
+        <div class="stats">
+          <div><b>3M</b><span>Training samples</span></div>
+          <div><b>16</b><span>Parameters</span></div>
+          <div><b>0.952</b><span>R² overall</span></div>
+          <div><b>3</b><span>Solvent contrasts</span></div>
+        </div>
+      </div>
+    </article>
+
+    <div class="grid">
+      <article class="card rv">
+        <div class="dom">Computer vision · diffusion</div>
+        <h4>SILO+ — latent diffusion for image restoration</h4>
+        <p>Designed the latent operator architecture — multi-scale convolutions, spatial attention, residual conditioning, zero-initialized output — for FFHQ inpainting and Gaussian deblurring. Kept the Stable Diffusion VAE and UNet frozen so training cost stayed low while quality beat the published SILO baseline.</p>
+        <div class="res"><b>~48%<em>LPIPS gain, inpainting</em></b><b>~47%<em>LPIPS gain, deblur</em></b><b>4.18M<em>Operator params</em></b></div>
+      </article>
+
+      <article class="card rv">
+        <div class="dom">Computational biology · protein LMs</div>
+        <h4>Residue-level protein disorder prediction</h4>
+        <p>Fused 320-dimensional ESM-2 embeddings with 66 engineered features through a multi-scale CNN, a two-layer Transformer, a BiLSTM, and a gated fusion head. Split at the protein level rather than the residue level to keep homologous sequences out of both sides of the evaluation.</p>
+        <div class="res"><b>0.836<em>ROC-AUC</em></b><b>0.575<em>F1</em></b><b>0.469<em>MCC</em></b></div>
+      </article>
+
+      <article class="card rv">
+        <div class="dom">NLP · transformers</div>
+        <h4>Amazon review sentiment &amp; rating classification</h4>
+        <p>A RoBERTa-base and DistilBERT pipeline covering both 3-class sentiment and 5-class star rating, with class-imbalance handling, a TF-IDF plus logistic-regression baseline for reference, and an error analysis of where the star scale genuinely blurs.</p>
+        <div class="res"><b>~84%<em>3-class accuracy</em></b><b>~80%<em>5-class accuracy</em></b></div>
+      </article>
+
+      <article class="card rv">
+        <div class="dom">Healthcare ML · multi-label</div>
+        <h4>Multidrug antibiotic resistance prediction</h4>
+        <p>Benchmarked logistic regression, SVM, random forest, MLP, and LightGBM on a multi-label clinical resistance task, using SMOTE to handle severe label imbalance across drug classes.</p>
+        <div class="res"><b>~0.90<em>F1 (LightGBM)</em></b><b>~0.96<em>ROC-AUC</em></b></div>
+      </article>
+
+      <article class="card rv">
+        <div class="dom">Responsible AI · master's thesis</div>
+        <h4>Redlining's Legacy in Greater St. Louis</h4>
+        <p>Joined 1930s HOLC redlining maps with census demographics, EPA environmental records, city crime data, and geospatial layers to quantify what the grades left behind. The project is also where my interest in fairness auditing and responsible statistical modeling started.</p>
+        <div class="res"><b>+4.8%<em>Violent-victimization risk</em></b><b>~2&times;<em>Pollutant-site density</em></b></div>
+      </article>
+
+      <article class="card rv">
+        <div class="dom">MLOps · AWS</div>
+        <h4>Real-time churn &amp; sentiment on SageMaker</h4>
+        <p>Built and deployed production inference pipelines on S3, Lambda, and SageMaker Pipelines, with automated retraining triggers and monitoring — the deployment counterpart to the modelling work above.</p>
+        <div class="res"><b>~50%<em>Less manual intervention</em></b><b>S3 · Lambda<em>SageMaker Pipelines</em></b></div>
+      </article>
+    </div>
+
+    <p class="sec-sub rv" style="margin-top:26px">Also built: an inventory anomaly and backorder pipeline (PCA, logistic regression, XGBoost), a U.S. freight-flow visualization with NetworkX origin–destination graphs, and a Reddit topic and sentiment study across 100+ subreddits using LDA.</p>
+  </div>
+</section>
+
+<hr class="fringe">
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag">Experience</span>
+      <h2 class="sec-title">Research rigor on top of<br>production engineering.</h2>
+      <p class="sec-sub">I did the deployment work before the research work, which is why the research is built to be deployed.</p>
+    </div>
+
+    <div class="tl">
+      <article class="job rv">
+        <div class="when">Aug 2025 — Present</div>
+        <h3>Graduate Machine Learning Researcher</h3>
+        <div class="where">University of Missouri–Columbia · Columbia, MO</div>
+        <ul>
+          <li>Design and train PyTorch models that recover physical parameters from experimental sensor data, combining Fourier Neural Operators, attention, and normalizing flows into a production-oriented inference pipeline.</li>
+          <li>Built an automated data-quality stage that filters corrupted and low-information measurements before inference, improving reliability on noisy real instrument data.</li>
+          <li>Implemented uncertainty estimation so the model returns calibrated confidence intervals rather than point predictions, enabling decision support in a closed-loop experimentation system.</li>
+          <li>Developing causal representation learning methods that tie latent variables to physically meaningful causal factors, validated with do-attribution and counterfactual tests against known ground truth.</li>
+        </ul>
+      </article>
+
+      <article class="job rv">
+        <div class="when">Jun 2023 — Jul 2025</div>
+        <h3>Data Analyst</h3>
+        <div class="where">Maven Enterprise Solutions · Remote, USA</div>
+        <ul>
+          <li>Engineered ETL and data-quality pipelines supporting real-time analytics, cutting reporting errors by 20% and improving dashboard reliability for client decisions.</li>
+          <li>Developed and deployed ML workflows for automated issue classification and query resolution, reducing average resolution time by 40% and raising user satisfaction by 20%.</li>
+          <li>Built NLP text-classification models to auto-categorize customer feedback and support tickets, cutting manual tagging effort by 60% and removing a recurring operational bottleneck.</li>
+        </ul>
+      </article>
+
+      <article class="job rv">
+        <div class="when">Jan 2020 — Jul 2021</div>
+        <h3>Business Analyst</h3>
+        <div class="where">Coupontopay · Remote</div>
+        <ul>
+          <li>Designed and analyzed randomized A/B experiments and clickstream analyses that lifted click-through rate by 45% and campaign efficiency by 32%.</li>
+          <li>Built regression and clustering models (K-Means, DBSCAN) predicting campaign ROI with 85% accuracy, directly informing roadmap and budget decisions.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<hr class="fringe">
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag">Technical toolkit</span>
+      <h2 class="sec-title">What I reach for.</h2>
+    </div>
+    <div class="skills">
+      <div class="sk rv"><h4><i style="background:var(--p3)"></i>Deep learning</h4>
+        <p>PyTorch · TensorFlow · Keras · CNNs · Transformers · self- and cross-attention · BiLSTM · VAEs · diffusion and latent-diffusion models · normalizing flows · flow matching · Fourier Neural Operators</p></div>
+      <div class="sk rv"><h4><i style="background:var(--p4)"></i>Causal &amp; trustworthy AI</h4>
+        <p>Structural causal models · interventional data generation · do-calculus and do-attribution · counterfactual analysis · identifiability and sensitivity analysis · invariance auditing · disentanglement · uncertainty estimation · calibration</p></div>
+      <div class="sk rv"><h4><i style="background:var(--p5)"></i>NLP &amp; foundation models</h4>
+        <p>Hugging Face Transformers · LLM fine-tuning · RoBERTa · DistilBERT · ESM-2 protein embeddings · text classification · sentiment analysis · named entity recognition · retrieval-augmented generation</p></div>
+      <div class="sk rv"><h4><i style="background:var(--p2)"></i>Scientific ML</h4>
+        <p>Inverse and ill-posed problems · neural operators · generative posterior inference · Fisher information and van Trees bounds · physics-based forward validation · autonomous experimentation · HPC workflows</p></div>
+      <div class="sk rv"><h4><i style="background:var(--p1)"></i>MLOps &amp; cloud</h4>
+        <p>AWS SageMaker · EC2 · S3 · RDS · Lambda · GCP · Docker · Git · Linux · model deployment · hyperparameter tuning · A/B testing · monitoring and retraining</p></div>
+      <div class="sk rv"><h4><i style="background:linear-gradient(120deg,var(--p3),var(--p5))"></i>Data &amp; evaluation</h4>
+        <p>Python · SQL · R · C++ · Bash · Pandas · NumPy · SciPy · scikit-learn · XGBoost · LightGBM · ETL and data-quality validation · feature engineering · PCA · SMOTE · K-Means · DBSCAN · Tableau</p></div>
+    </div>
+  </div>
+</section>
+
+<hr class="fringe">
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="tag">Education</span>
+      <h2 class="sec-title">Signal processing to<br>scientific machine learning.</h2>
+    </div>
+    <div class="edu">
+      <div class="ed rv"><p class="deg">Ph.D., Computer Science</p><p class="sch">University of Missouri–Columbia — deep learning, computer vision, NLP, scientific ML.</p><div class="meta">Aug 2025 — Present · GPA 3.95 / 4.00</div></div>
+      <div class="ed rv"><p class="deg">M.S., Data Science &amp; Analytics</p><p class="sch">University of Missouri–Columbia — machine learning, data mining, cloud computing.</p><div class="meta">Aug 2021 — May 2023 · GPA 3.81 / 4.00</div></div>
+      <div class="ed rv"><p class="deg">B.Tech., Electronics &amp; Communication</p><p class="sch">Manipal University — signal processing, communication systems, embedded systems.</p><div class="meta">Aug 2016 — May 2020</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" style="padding:56px 0 0">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="who">
+        <img class="pic" src="photo.jpg" alt="Mithilesh Gollapelli"
+             onerror="this.outerHTML='&lt;div class=&quot;fallback&quot;&gt;MG&lt;/div&gt;'">
+        <div class="who-t"><b>Mithilesh Gollapelli</b><span>Columbia, Missouri</span></div>
+      </div>
+      <span class="tag">Open to opportunities</span>
+      <h2>Let's build models that<br>know what they don't know.</h2>
+      <p>I'm looking for work where uncertainty, causality, and the underlying physics matter as much as the headline metric.</p>
+      <div class="seeking">
+        <div><b>Research internships</b><span>Summer 2027, at industrial or national labs working on AI for science.</span></div>
+        <div><b>AI / ML engineering</b><span>Full-time roles across the model lifecycle — research through deployment.</span></div>
+        <div><b>Collaborations</b><span>Scientific ML, trustworthy generative models, autonomous experimentation.</span></div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-1 copy" id="copyMail" type="button">mithilesh.gollapelli7@gmail.com</button>
+        <a class="btn btn-2" href="https://www.linkedin.com/in/mithilesh-gollapelli-1a177613b/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+        <a class="btn btn-2" href="https://github.com/mithilesh-7" target="_blank" rel="noopener">GitHub &nearr;</a>
+        <a class="btn btn-2" href="Mithilesh_Gollapelli_Resume.pdf" download>Résumé</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="wrap foot-in">
+      <span>© 2026 Mithilesh Gollapelli · Columbia, Missouri</span>
+      <span class="foot-links">
+        <a href="mailto:mithilesh.gollapelli7@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/mithilesh-gollapelli-1a177613b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/mithilesh-7" target="_blank" rel="noopener">GitHub</a>
+        <a href="Mithilesh_Gollapelli_Resume.pdf" download>Résumé</a>
+      </span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+/* ============================================================
+   Live neutron reflectivity — Parratt recursion, computed in
+   the browser. Not a decorative squiggle: this is the actual
+   forward model the research inverts.
+   ============================================================ */
+(function(){
+  var cv = document.getElementById('plot');
+  if(!cv) return;
+  var ctx = cv.getContext('2d');
+
+  // --- minimal complex arithmetic ---
+  function add(a,b){return [a[0]+b[0],a[1]+b[1]];}
+  function sub(a,b){return [a[0]-b[0],a[1]-b[1]];}
+  function mul(a,b){return [a[0]*b[0]-a[1]*b[1], a[0]*b[1]+a[1]*b[0]];}
+  function div(a,b){var d=b[0]*b[0]+b[1]*b[1]; if(d===0) return [0,0];
+    return [(a[0]*b[0]+a[1]*b[1])/d,(a[1]*b[0]-a[0]*b[1])/d];}
+  function cexp(a){var e=Math.exp(a[0]);return [e*Math.cos(a[1]), e*Math.sin(a[1])];}
+  function csqrt(a){
+    var r=Math.hypot(a[0],a[1]);
+    var re=Math.sqrt(Math.max(0,(r+a[0])/2));
+    var im=Math.sqrt(Math.max(0,(r-a[0])/2));
+    if(a[1]<0) im=-im;
+    return [re,im];
+  }
+
+  // Parratt recursion. layers: fronting first, backing last.
+  // sld in 1e-6 A^-2, thick and rough in Angstrom, q in A^-1.
+  function reflect(q, L){
+    var n=L.length, rho0=L[0].sld*1e-6, kz=[], j;
+    for(j=0;j<n;j++){
+      kz.push(csqrt([q*q/4 - 4*Math.PI*(L[j].sld*1e-6 - rho0), 0]));
+    }
+    var R=[0,0];
+    for(j=n-2;j>=0;j--){
+      var kj=kz[j], kj1=kz[j+1];
+      var r=div(sub(kj,kj1), add(kj,kj1));
+      var s=L[j+1].rough||0;
+      var kk=mul(kj,kj1);
+      r=mul(r, cexp([-2*kk[0]*s*s, -2*kk[1]*s*s]));   // Nevot–Croce damping
+      if(j+1<=n-2){
+        var d=L[j+1].thick;
+        var ph=cexp([-2*kz[j+1][1]*d, 2*kz[j+1][0]*d]); // exp(2 i kz d)
+        var Rp=mul(R,ph);
+        R=div(add(r,Rp), add([1,0], mul(r,Rp)));
+      } else {
+        R=r;
+      }
+    }
+    var v=R[0]*R[0]+R[1]*R[1];
+    return Math.min(1, Math.max(1e-9, v));
+  }
+
+  // A supported lipid bilayer at a solid-liquid interface. The beam
+  // enters through the silicon block, so Si is the fronting medium.
+  function stack(p){
+    return [
+      {sld:2.07, rough:0},                                  // silicon fronting
+      {sld:3.47, thick:12, rough:3.0},                      // native oxide
+      {sld:1.90+p.hs, thick:9+p.hd,  rough:3.2},            // inner head group
+      {sld:-0.40+p.ts, thick:32+p.td, rough:3.0},           // hydrocarbon tails
+      {sld:1.90+p.hs, thick:9+p.hd,  rough:3.2},            // outer head group
+      {sld:6.36, rough:3.5}                                 // D2O backing
+    ];
+  }
+
+  var QMIN=0.008, QMAX=0.25, N=340, LOGLO=-6.4, LOGHI=0.15;
+  var members=[], truth=null, data=[];
+
+  // deterministic pseudo-random so the figure looks the same every load
+  var _s=20260813;
+  function rnd(){ _s=(_s*1103515245+12345)&0x7fffffff; return _s/0x7fffffff; }
+  function gauss(){ return Math.sqrt(-2*Math.log(rnd()+1e-9))*Math.cos(6.283185*rnd()); }
+
+  function build(){
+    members=[]; 
+    var seeds=[
+      {td:0,   ts:0,     hd:0,   hs:0},
+      {td:2.6, ts:0.16,  hd:-0.7,hs:0.05},
+      {td:-2.4,ts:-0.15, hd:0.8, hs:-0.05},
+      {td:4.1, ts:0.27,  hd:-1.2,hs:0.09},
+      {td:-3.8,ts:-0.24, hd:1.1, hs:-0.08},
+      {td:1.5, ts:-0.09, hd:1.4, hs:0.04},
+      {td:-1.3,ts:0.10,  hd:-1.5,hs:-0.04},
+      {td:5.2, ts:0.34,  hd:0.5, hs:0.11},
+      {td:-5.0,ts:-0.31, hd:-0.4,hs:-0.10},
+      {td:3.0, ts:-0.20, hd:1.8, hs:0.07},
+      {td:-2.8,ts:0.22,  hd:-1.9,hs:-0.06},
+      {td:6.0, ts:0.12,  hd:-2.2,hs:0.13}
+    ];
+    for(var s=0;s<seeds.length;s++){
+      var L=stack(seeds[s]), pts=[];
+      for(var i=0;i<N;i++){
+        var q=QMIN+(QMAX-QMIN)*i/(N-1);
+        pts.push([q, Math.log10(reflect(q,L))]);
+      }
+      members.push(pts);
+    }
+    truth=members[0];
+
+    // Measured points: counting statistics degrade as R falls, so the
+    // error bars widen exactly where the candidates disagree.
+    data=[]; _s=20260813;
+    var TL=stack(seeds[0]);
+    for(var k=0;k<46;k++){
+      var qq=QMIN+(QMAX-QMIN)*Math.pow(k/45,1.15);
+      var lr=Math.log10(reflect(qq,TL));
+      var sig=Math.min(.42, .012+Math.pow(Math.max(0,-lr)/6.4,2.6)*1.15);
+      data.push([qq, lr+gauss()*sig, sig]);
+    }
+  }
+
+  var W=0,H=0,PADL=46,PADR=12,PADT=14,PADB=30;
+  function size(){
+    var dpr=Math.min(2, window.devicePixelRatio||1);
+    var rect=cv.getBoundingClientRect();
+    W=rect.width; H=rect.height;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function X(q){return PADL + (q-QMIN)/(QMAX-QMIN)*(W-PADL-PADR);}
+  function Y(l){return PADT + (LOGHI-l)/(LOGHI-LOGLO)*(H-PADT-PADB);}
+
+  function axes(){
+    ctx.save();
+    ctx.strokeStyle='rgba(186,140,255,.13)'; ctx.lineWidth=1;
+    ctx.font='500 9.5px "IBM Plex Mono", monospace';
+    ctx.fillStyle='rgba(168,143,201,.62)';
+    for(var d=0;d>=-6;d--){
+      var y=Math.round(Y(d))+.5;
+      if(y>H-PADB+2) continue;
+      ctx.beginPath(); ctx.moveTo(PADL,y); ctx.lineTo(W-PADR,y); ctx.stroke();
+      ctx.textAlign='right'; ctx.textBaseline='middle';
+      ctx.fillText(d===0?'1':('1e'+d), PADL-8, y);
+    }
+    var ticks=[0.05,0.10,0.15,0.20,0.25];
+    ctx.textAlign='center'; ctx.textBaseline='top';
+    for(var t=0;t<ticks.length;t++){
+      var x=Math.round(X(ticks[t]))+.5;
+      ctx.beginPath(); ctx.moveTo(x,PADT); ctx.lineTo(x,H-PADB); 
+      ctx.strokeStyle='rgba(186,140,255,.07)'; ctx.stroke();
+      ctx.fillText(ticks[t].toFixed(2), x, H-PADB+7);
+    }
+    ctx.restore();
+  }
+
+  function curve(pts, frac, style, width, alpha){
+    var last=Math.max(2, Math.floor(pts.length*frac));
+    ctx.save();
+    ctx.globalAlpha=alpha; ctx.strokeStyle=style; ctx.lineWidth=width;
+    ctx.lineJoin='round'; ctx.lineCap='round';
+    ctx.beginPath();
+    for(var i=0;i<last;i++){
+      var x=X(pts[i][0]), y=Y(Math.max(LOGLO,pts[i][1]));
+      i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+    }
+    ctx.stroke(); ctx.restore();
+  }
+
+  var ramp=['#6A1FB0','#7B25B8','#8C2BC0','#9D31C9','#AE37B8','#B5179E','#C71B8F','#D91F7F','#E52370','#F72585','#F73D8F','#F75599'];
+
+  function points(frac){
+    if(frac<=0) return;
+    ctx.save();
+    ctx.globalAlpha=Math.min(1,frac);
+    for(var i=0;i<data.length;i++){
+      var q=data[i][0], v=data[i][1], s=data[i][2];
+      if(v<LOGLO) continue;
+      var x=X(q), y=Y(v);
+      ctx.strokeStyle='rgba(255,214,10,.42)'; ctx.lineWidth=1;
+      ctx.beginPath();
+      ctx.moveTo(x, Y(Math.min(LOGHI,v+s))); ctx.lineTo(x, Y(Math.max(LOGLO,v-s)));
+      ctx.stroke();
+      ctx.fillStyle='#FFD60A';
+      ctx.beginPath(); ctx.arc(x,y,1.9,0,6.284); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function draw(frac){
+    ctx.clearRect(0,0,W,H);
+    axes();
+    for(var i=members.length-1;i>=1;i--){
+      curve(members[i], frac, ramp[i%ramp.length], 1.35, .55);
+    }
+    ctx.save();
+    ctx.shadowColor='rgba(255,133,0,.45)'; ctx.shadowBlur=8;
+    curve(members[0], frac, '#FF7B00', 1.7, .85);
+    ctx.restore();
+    points((frac-.55)/.45);
+  }
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var start=null, done=false;
+  function tick(ts){
+    if(!start) start=ts;
+    var f=Math.min(1,(ts-start)/1500);
+    var e=1-Math.pow(1-f,3);
+    draw(e);
+    if(f<1) requestAnimationFrame(tick); else done=true;
+  }
+
+  function init(){
+    size(); build();
+    if(reduce){ draw(1); done=true; }
+    else { start=null; done=false; requestAnimationFrame(tick); }
+  }
+  init();
+
+  var rt;
+  window.addEventListener('resize', function(){
+    clearTimeout(rt);
+    rt=setTimeout(function(){ size(); draw(done?1:1); }, 140);
+  });
+})();
+
+/* copy email — one tap on mobile, where most recruiters open this */
+(function(){
+  var b=document.getElementById('copyMail'); if(!b) return;
+  var mail='mithilesh.gollapelli7@gmail.com', t;
+  b.addEventListener('click',function(){
+    var done=function(){
+      b.textContent='Copied to clipboard'; b.classList.add('ok');
+      clearTimeout(t); t=setTimeout(function(){ b.textContent=mail; b.classList.remove('ok'); },1900);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(done).catch(function(){ location.href='mailto:'+mail; });
+    } else { location.href='mailto:'+mail; }
+  });
+})();
+
+/* scroll reveal */
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++) els[i].classList.add('on');
+    return;
+  }
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }});
+  },{threshold:.1, rootMargin:'0px 0px -40px 0px'});
+  for(var j=0;j<els.length;j++){
+    els[j].style.transitionDelay=(Math.min(3,(j%4))*70)+'ms';
+    io.observe(els[j]);
+  }
+})();
+</script>
+
+</body>
+</html>
